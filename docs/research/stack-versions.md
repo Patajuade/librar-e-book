@@ -32,7 +32,9 @@ the project pins Node 26 in `.nvmrc`.
 
 The project uses .NET 10 (LTS, [ADR 0005](../decisions/0005-dotnet-version.md)), so the 10.x line of
 the Npgsql provider, and PostgreSQL 18 ([ADR 0006](../decisions/0006-postgresql-and-ef-core.md)). The
-newer releases in the table are kept for reference.
+newer releases in the table are kept for reference. The latest .NET 10 SDK is 10.0.405, with the
+10.0.16 runtime, released on 2026-12-08
+([official release metadata](https://builds.dotnet.microsoft.com/dotnet/release-metadata/releases-index.json)).
 
 ## On the developer's machine (2026-12-18)
 
@@ -40,7 +42,7 @@ newer releases in the table are kept for reference.
 | --------------- | ------------------------------------------- | -------------------------------------------------------- |
 | Node.js         | 18.12.0 (system default); 24.22.0 and 26.15.1 through fnm 1.39.0 | `.nvmrc` pins `26`: fnm switches to 26.15.1 on `cd` into the repository |
 | npm             | 9.6.7 with Node 18; 11.21.3 with Node 26    | comes with Node                                          |
-| .NET SDK        | 9.0.319 and 10.0.402                        | .NET 10 is the project's line ([ADR 0005](../decisions/0005-dotnet-version.md)); newer 10.0 patch: check in Phase 0 |
+| .NET SDK        | 9.0.319, 10.0.402 and 10.0.405              | .NET 10 is the project's line ([ADR 0005](../decisions/0005-dotnet-version.md)); `global.json` pins it in Phase 3 ([#2](https://github.com/Patajuade/librar-e-book/issues/2)) |
 | Docker          | 29.9.2, Compose v5.6.1                      |                                                          |
 | GitHub CLI      | 2.102.0                                     |                                                          |
 | Git             | 2.37.1.windows.1                            |                                                          |
@@ -48,7 +50,8 @@ newer releases in the table are kept for reference.
 
 ## To check when the phase starts
 
-- Phase 1: the `@nx/dotnet` docs (empty pages on 2026-12-18).
+- Phase 3: the `@nx/dotnet` docs. The nx.dev pages come out empty when a script reads them; their
+  sources are in the [nrwl/nx repository](https://github.com/nrwl/nx/tree/master/astro-docs/src/content/docs).
 - Phase 4: React Router 8's migration notes (React's docs still name v7); TanStack Query's major
   version; the react-i18next version and its React 19 support.
 - Phase 8: a drag-and-drop library for React, with its accessibility support.
