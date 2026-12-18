@@ -13,13 +13,13 @@ issue per task, labels `area:frontend`, `area:backend`, `area:infra`, `area:ci`,
 
 ## Phase 0 — Environment and repository
 
-- **Learn**: one Node version per project with fnm and `.nvmrc`; picking the .NET SDK with
-  `global.json`; GitHub Projects, milestones and labels; protecting `main` with a ruleset.
+- **Learn**: one Node version per project with fnm and `.nvmrc`; GitHub Projects, milestones and
+  labels; protecting `main` with a ruleset.
 - **Tasks**
   - Install Node 26 LTS with fnm (the machine's default Node is 18.12.0). Check that Nx 24 supports
     it before pinning it.
-  - .NET 10 SDK ([ADR 0005](../decisions/0005-dotnet-version.md)): 10.0.402 is installed; check for
-    a newer 10.0 patch, then pin it with `global.json`.
+  - .NET 10 SDK ([ADR 0005](../decisions/0005-dotnet-version.md)): install the latest 10.0 patch. The
+    `global.json` pin moved to Phase 3 ([#2](https://github.com/Patajuade/librar-e-book/issues/2)).
   - Create the project board, the milestones and the labels with `gh`.
   - First commit on `main`: this documentation, by the developer.
   - Protect `main`: pull request required; required CI checks are added in Phase 2.
@@ -62,9 +62,13 @@ issue per task, labels `area:frontend`, `area:backend`, `area:infra`, `area:ci`,
 
 - **Learn**: the ASP.NET Core hosting model, dependency injection, middleware, configuration;
   Minimal APIs (`MapGroup`, `TypedResults`); OpenAPI; ProblemDetails; EF Core migrations with
-  PostgreSQL; Docker Compose; integration tests with `WebApplicationFactory` and Testcontainers.
+  PostgreSQL; Docker Compose; integration tests with `WebApplicationFactory` and Testcontainers;
+  picking the .NET SDK with `global.json`.
 - **Tasks**
   - API and test projects from `dotnet new` templates, detected by `@nx/dotnet`.
+  - `global.json` for the .NET 10 SDK, in the same pull request as the first `.csproj`
+    ([#2](https://github.com/Patajuade/librar-e-book/issues/2)): the `@nx/dotnet` analyzer fails on a `global.json` without any project
+    file.
   - `/health`, the OpenAPI document and a UI to browse it.
   - `compose.yaml` with PostgreSQL; connection string in user secrets.
   - `DbContext`, first migration.
