@@ -25,6 +25,11 @@ phase starts, and update this page in the same pull request.
 | Lingui                              | 6.13.0                                    | 2026-12-11              | —                                                | [GitHub releases](https://github.com/lingui/js-lingui/releases) |
 | MADR (ADR template)                 | 4.0.0                                     | 2024-09-17              | —                                                | [adr.github.io/madr](https://adr.github.io/madr/) |
 
+Nx 24 supports Node 26.x, 24.x and ^22.13.0, according to the table that Nx calls "the official
+compatibility matrix" ([Nx with Node.js](https://nx.dev/docs/technologies/node/introduction),
+[source](https://github.com/nrwl/nx/blob/52e0c309/astro-docs/src/content/docs/technologies/node/introduction.mdoc)):
+the project pins Node 26 in `.nvmrc`.
+
 The project uses .NET 10 (LTS, [ADR 0005](../decisions/0005-dotnet-version.md)), so the 10.x line of
 the Npgsql provider, and PostgreSQL 18 ([ADR 0006](../decisions/0006-postgresql-and-ef-core.md)). The
 newer releases in the table are kept for reference.
@@ -33,8 +38,8 @@ newer releases in the table are kept for reference.
 
 | Tool            | Installed                                   | Note                                                     |
 | --------------- | ------------------------------------------- | -------------------------------------------------------- |
-| Node.js         | 18.12.0 (system default)                    | fnm 1.39.0 is installed: the project pins its own version |
-| npm             | 9.6.7                                       | comes with Node                                          |
+| Node.js         | 18.12.0 (system default); 24.22.0 and 26.15.1 through fnm 1.39.0 | `.nvmrc` pins `26`: fnm switches to 26.15.1 on `cd` into the repository |
+| npm             | 9.6.7 with Node 18; 11.21.3 with Node 26    | comes with Node                                          |
 | .NET SDK        | 9.0.319 and 10.0.402                        | .NET 10 is the project's line ([ADR 0005](../decisions/0005-dotnet-version.md)); newer 10.0 patch: check in Phase 0 |
 | Docker          | 29.9.2, Compose v5.6.1                      |                                                          |
 | GitHub CLI      | 2.102.0                                     |                                                          |
@@ -43,7 +48,6 @@ newer releases in the table are kept for reference.
 
 ## To check when the phase starts
 
-- Phase 0: does Nx 24 support Node 26? (Nx's docs, before pinning `.nvmrc`.)
 - Phase 1: the `@nx/dotnet` docs (empty pages on 2026-12-18).
 - Phase 4: React Router 8's migration notes (React's docs still name v7); TanStack Query's major
   version; the react-i18next version and its React 19 support.
