@@ -1,6 +1,6 @@
 # Journal
 
-**Current phase: planning done; next is [Phase 0](roadmap.md#phase-0--environment-and-repository).**
+**Current phase: [Phase 1](roadmap.md#phase-1--nx-workspace)** (Phase 0 done on 2026-12-18).
 
 One entry per work session, most recent first. Format:
 
@@ -14,6 +14,53 @@ One entry per work session, most recent first. Format:
 ```
 
 ## Sessions
+
+### 2026-12-18 — Phase 0: environment and repository
+
+- Done:
+  - The developer made the first commit on `main`, with the planning docs.
+  - `main` is protected by the "Protect main" ruleset:
+    - no deletion and no force push;
+    - a pull request is required, with 0 approvals, since one developer works on the project;
+    - nobody is on the bypass list.
+
+    Head branches are deleted automatically after a merge.
+  - GitHub now has labels (`area:*`, `type:test`), one milestone per phase, a private project board
+    linked to the repository, and issues #1 to #7. Issues #6 and #7 are blocked by the Nx issue
+    (#4).
+  - [#1](https://github.com/Patajuade/librar-e-book/issues/1): Node 26 is pinned in `.nvmrc`
+    ([PR #8](https://github.com/Patajuade/librar-e-book/pull/8)). Nx 24 supports Node 26.x
+    according to its official compatibility matrix.
+  - [#2](https://github.com/Patajuade/librar-e-book/issues/2): the .NET 10 SDK was upgraded to
+    10.0.405. The `global.json` pin moved to Phase 3: according to its source, the `@nx/dotnet`
+    analyzer fails on a `global.json` without any project file.
+  - Commits in this repository use the GitHub noreply address.
+  - Phase 0 validation:
+    - `node -v` shows v26.15.1 in the repository.
+    - `dotnet --list-sdks` lists 10.0.405.
+    - `gh auth status` shows the developer signed in.
+    - `docker version` shows client 29.9.2, but the engine did not answer: Docker Desktop was not
+      running. The engine is needed from Phase 3.
+- Learned:
+  - Node runs the JavaScript tools here (npm, Nx, Vite), not the app in production.
+  - fnm switches Node on `cd`. In PowerShell it replaces the `cd` alias, so `Set-Location` alone
+    does not switch. `fnm install` can change fnm's default version.
+  - A ruleset can require a pull request without any approval: "The pull request doesn't
+    necessarily have to be approved, but it must be opened".
+  - Conventional Commits: the colon follows the type directly (`docs: …`). Several small commits
+    make a pull request easier to review.
+  - The nx.dev pages come out empty when a script reads them. Their sources in the nrwl/nx
+    repository can be read instead.
+  - Git for Windows (`core.autocrlf=true`) checks files out with CRLF line endings, while the
+    repository stores LF.
+- Next step: Phase 1.
+  - [#4](https://github.com/Patajuade/librar-e-book/issues/4): add Nx.
+  - [#5](https://github.com/Patajuade/librar-e-book/issues/5): `.editorconfig`, `.gitignore` and
+    Prettier. This issue also settles the line endings.
+- Open questions, to decide before Phase 2 makes CI checks required:
+  - The ruleset allows all three merge methods, and PR #8 used a merge commit. Keep all three, or
+    choose one?
+  - Must review conversations be resolved before a merge?
 
 ### 2026-12-18 — Decisions made
 
