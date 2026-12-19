@@ -66,6 +66,8 @@ Details: [docs/guides/working-with-ai.md](docs/guides/working-with-ai.md).
   `Closes #N` in the commit or the pull request body.
 - Push the branch and open a pull request with `gh pr create`. **Never merge into `main`**, never
   push to `main`: the developer reviews and merges.
+- A ruleset enforces this on `main`: merge commits only, review conversations resolved before a
+  merge ([ADR 0012](docs/decisions/0012-protect-main-merge-commits.md)).
 
 ## Decisions
 
