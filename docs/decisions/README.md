@@ -24,3 +24,4 @@ significant" ([adr.github.io](https://adr.github.io/)). We use the
 | [0010](0010-internationalization.md)              | English and French with react-i18next and ASP.NET Core localization     | accepted |
 | [0011](0011-hosting-azure-container-apps-neon.md) | Azure Container Apps and Neon for hosting                               | accepted |
 | [0012](0012-protect-main-merge-commits.md)        | Protect main: pull requests, merge commits only, resolved conversations | accepted |
+| [0013](0013-nx-claude-code-plugin.md)             | Nx plugin for Claude Code, installed at project scope                   | accepted |
