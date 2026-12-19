@@ -48,9 +48,9 @@ One or two sentences: the problem this feature solves for the person using the a
 
 ## Index
 
-| Spec                                   | Feature            | Status |
-| -------------------------------------- | ------------------ | ------ |
-| [0001](0001-accounts.md)               | Accounts           | draft  |
-| [0002](0002-book-search.md)            | Find a book        | draft  |
-| [0003](0003-reading-list.md)           | My reading list    | draft  |
-| [0004](0004-bookshelf.md)              | Interactive shelf  | draft  |
+| Spec                         | Feature           | Status |
+| ---------------------------- | ----------------- | ------ |
+| [0001](0001-accounts.md)     | Accounts          | draft  |
+| [0002](0002-book-search.md)  | Find a book       | draft  |
+| [0003](0003-reading-list.md) | My reading list   | draft  |
+| [0004](0004-bookshelf.md)    | Interactive shelf | draft  |

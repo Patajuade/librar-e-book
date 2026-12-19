@@ -6,11 +6,11 @@ each step are in [the research](../research/ai-assisted-development.md); the age
 
 ## Roles
 
-| Who           | Does                                                                                                   |
-| ------------- | ------------------------------------------------------------------------------------------------------ |
-| The developer | Decides (ADRs, specs, scope), writes code by hand to learn it, reviews and merges                      |
+| Who           | Does                                                                                                             |
+| ------------- | ---------------------------------------------------------------------------------------------------------------- |
+| The developer | Decides (ADRs, specs, scope), writes code by hand to learn it, reviews and merges                                |
 | The agent     | Researches the official docs, proposes and explains, writes code and tests, runs the checks, opens pull requests |
-| The tools     | Enforce what must never be forgotten: formatter, linter, tests, CI, required checks on `main`          |
+| The tools     | Enforce what must never be forgotten: formatter, linter, tests, CI, required checks on `main`                    |
 
 ## A session
 
