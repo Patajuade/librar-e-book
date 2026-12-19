@@ -90,7 +90,13 @@ developer reviews them. Book data from Open Library is never translated.
 
 ## Commands
 
-No code yet. Phase 1 adds the workspace and its commands here (install, serve, test, lint, build).
+Run them from the repository root, with the Node version of `.nvmrc` (26). In a shell that does not
+load the fnm hook, run `fnm use` first. Details: [docs/guides/commands.md](docs/guides/commands.md).
+
+- Install: `npm ci` (the exact versions of `package-lock.json`).
+- Format: `npx nx format:check --all` to check, `npx nx format:write --all` to fix.
+- Explore: `npx nx show projects`, `npx nx graph`.
+- Serve, test, lint and build arrive with the first projects (Phases 3 and 4).
 
 ## End of session
 

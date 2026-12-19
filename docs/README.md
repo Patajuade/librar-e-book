@@ -37,11 +37,12 @@ The documentation is split by **what the reader needs**, following the four kind
 
 ## Guides and learning
 
-| File                                                           | Kind        | Content                                                     |
-| -------------------------------------------------------------- | ----------- | ----------------------------------------------------------- |
-| [guides/working-with-ai.md](guides/working-with-ai.md)         | How-to      | How the developer and the agent work together, step by step |
-| [learning/glossary.md](learning/glossary.md)                   | Reference   | Terms met in the project, each with its official definition |
-| [learning/from-recip-e-book.md](learning/from-recip-e-book.md) | Explanation | What we keep from the previous project and what we change   |
+| File                                                           | Kind        | Content                                                               |
+| -------------------------------------------------------------- | ----------- | --------------------------------------------------------------------- |
+| [guides/working-with-ai.md](guides/working-with-ai.md)         | How-to      | How the developer and the agent work together, step by step           |
+| [guides/commands.md](guides/commands.md)                       | How-to      | The commands that exist today, what each one does, and when to use it |
+| [learning/glossary.md](learning/glossary.md)                   | Reference   | Terms met in the project, each with its official definition           |
+| [learning/from-recip-e-book.md](learning/from-recip-e-book.md) | Explanation | What we keep from the previous project and what we change             |
 
 A commands guide (how-to) is added in Phase 1, once there are commands to run.
 
