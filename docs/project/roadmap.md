@@ -9,7 +9,7 @@ Tasks are GitHub issues since 2026-12-18: one [milestone](https://github.com/Pat
 per task, labels `area:frontend`, `area:backend`, `area:infra`, `area:ci`, `area:docs` and
 `type:test`, and a project board. The task lists below give the plan; the issues track the work.
 
-**Current phase: Phase 1** (Phase 0 done on 2026-12-18). Progress is tracked in
+**Current phase: Phase 2** (Phase 0 done on 2026-12-18, Phase 1 on 2026-12-19). Progress is tracked in
 [journal.md](journal.md).
 
 ## Phase 0 — Environment and repository
@@ -32,16 +32,28 @@ per task, labels `area:frontend`, `area:backend`, `area:infra`, `area:ci`, `area
 
 ## Phase 1 — Nx workspace
 
+**Done on 2026-12-19** (see the [journal](journal.md)).
+
 - **Learn**: what Nx adds to npm scripts (project graph, inferred tasks, cache, `affected`); tags
   and module boundaries.
 - **Tasks**
   - Add Nx to the existing repository following the
     [installation page](https://nx.dev/docs/getting-started/installation) (`npx nx@latest init`),
     or create a workspace with `npx create-nx-workspace@latest`: decide after reading both pages.
-  - `.editorconfig`, `.gitignore` and Prettier from the official templates.
+    Done with `nx init`, run by the developer, in [#4](https://github.com/Patajuade/librar-e-book/issues/4)
+    ([PR #10](https://github.com/Patajuade/librar-e-book/pull/10)).
+  - `.editorconfig`, `.gitignore` and Prettier from the official templates. Done in
+    [#5](https://github.com/Patajuade/librar-e-book/issues/5)
+    ([PR #11](https://github.com/Patajuade/librar-e-book/pull/11)), with a `.gitattributes` for LF
+    line endings.
   - Run `npx nx configure-ai-agents` ([AI setup](https://nx.dev/docs/getting-started/ai-setup)):
-    Nx MCP server and agent skills. Merge what it writes into `AGENTS.md` and `CLAUDE.md`.
-  - Fill the "Commands" section of `AGENTS.md`; start `docs/guides/commands.md`.
+    Nx MCP server and agent skills. Merge what it writes into `AGENTS.md` and `CLAUDE.md`. Done for
+    Claude Code only in [#6](https://github.com/Patajuade/librar-e-book/issues/6)
+    ([PR #13](https://github.com/Patajuade/librar-e-book/pull/13)); the Nx plugin is installed at
+    project scope.
+  - Fill the "Commands" section of `AGENTS.md`; start `docs/guides/commands.md`. Done in
+    [#7](https://github.com/Patajuade/librar-e-book/issues/7)
+    ([PR #12](https://github.com/Patajuade/librar-e-book/pull/12)).
 - **Validation**: `nx graph` opens; `git status` is clean after the commit.
 
 ## Phase 2 — Continuous integration
