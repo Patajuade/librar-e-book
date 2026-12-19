@@ -31,7 +31,8 @@ compatibility matrix" ([Nx with Node.js](https://nx.dev/docs/technologies/node/i
 the project pins Node 26 in `.nvmrc`. The repository has nx 24.1.1 as a dev dependency, added by
 `nx init` ([#4](https://github.com/Patajuade/librar-e-book/issues/4)); its install script is denied
 in `allowScripts`, since npm 11 blocks dependency install scripts by default
-([npm install-scripts](https://docs.npmjs.com/cli/v11/commands/npm-install-scripts)).
+([npm install-scripts](https://docs.npmjs.com/cli/v11/commands/npm-install-scripts)). Prettier
+3.10.3 is pinned exactly, as its [install page](https://prettier.io/docs/install) advises ([#5](https://github.com/Patajuade/librar-e-book/issues/5)).
 
 The project uses .NET 10 (LTS, [ADR 0005](../decisions/0005-dotnet-version.md)), so the 10.x line of
 the Npgsql provider, and PostgreSQL 18 ([ADR 0006](../decisions/0006-postgresql-and-ef-core.md)). The
