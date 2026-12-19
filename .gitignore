@@ -1,2 +1,8 @@
 # Minimal for now: issue #5 rebuilds this file from the official templates.
 node_modules/
+
+
+
+.nx/cache
+.nx/workspace-data
+.nx/migrate-runs

@@ -12,5 +12,9 @@
   "bugs": {
     "url": "https://github.com/Patajuade/librar-e-book/issues"
   },
-  "homepage": "https://github.com/Patajuade/librar-e-book#readme"
+  "homepage": "https://github.com/Patajuade/librar-e-book#readme",
+  "devDependencies": {
+    "nx": "24.1.1"
+  },
+  "nx": {}
 }
