@@ -39,7 +39,7 @@ Each person has their own library, reachable only by them.
 9. Given too many sign-in or sign-up attempts from one client in a short time, then the API answers
    `429` and the app asks to wait.
 10. Given a signed-in person, when a state-changing request reaches the API from another site, then
-   it is refused.
+    it is refused.
 11. The session cookie is `HttpOnly` and `Secure`, and has a `SameSite` attribute.
 
 ## Out of scope

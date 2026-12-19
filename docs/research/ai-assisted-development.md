@@ -20,14 +20,14 @@ project, as opposed to facts.
 
 ### Adoption
 
-| Figure                                                                                         | Source |
-| ---------------------------------------------------------------------------------------------- | ------ |
-| 90% of respondents use AI at work; more than 80% believe it increased their productivity        | [DORA 2025](https://dora.dev/dora-report-2025/), nearly 5,000 technology professionals |
-| 73% of respondents who use AI coding assistants or agents use them daily                        | [Stack Overflow 2026 blog](https://stackoverflow.blog/2026/10/06/the-results-of-the-2026-developer-survey-are-here/), more than 30,000 respondents |
-| 62% view AI at least somewhat positively; 71% among daily users                                 | same |
-| Coding agents used: Claude Code 66%, GitHub Copilot 59%                                         | [Stack Overflow 2026, AI](https://survey.stackoverflow.co/2026/ai) |
-| To find answers: search online 83%, ask an AI agent 70%                                         | Stack Overflow 2026 blog |
-| Tools are chosen for quality (75%) more than cost (38%)                                         | Stack Overflow 2026 blog |
+| Figure                                                                                   | Source                                                                                                                                             |
+| ---------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 90% of respondents use AI at work; more than 80% believe it increased their productivity | [DORA 2025](https://dora.dev/dora-report-2025/), nearly 5,000 technology professionals                                                             |
+| 73% of respondents who use AI coding assistants or agents use them daily                 | [Stack Overflow 2026 blog](https://stackoverflow.blog/2026/10/06/the-results-of-the-2026-developer-survey-are-here/), more than 30,000 respondents |
+| 62% view AI at least somewhat positively; 71% among daily users                          | same                                                                                                                                               |
+| Coding agents used: Claude Code 66%, GitHub Copilot 59%                                  | [Stack Overflow 2026, AI](https://survey.stackoverflow.co/2026/ai)                                                                                 |
+| To find answers: search online 83%, ask an AI agent 70%                                  | Stack Overflow 2026 blog                                                                                                                           |
+| Tools are chosen for quality (75%) more than cost (38%)                                  | Stack Overflow 2026 blog                                                                                                                           |
 
 ### What developers use AI for
 
@@ -103,14 +103,14 @@ on 2026-12-18, so no figure is kept here. To verify before relying on it.
 
 ## 2. Standards and tools that emerged
 
-| What                           | Facts                                                                                                                                                                                                                                                                                                                        |
-| ------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **AGENTS.md**                  | "a README for agents", "used by over 60k open-source projects", read by Codex, Cursor, GitHub Copilot coding agent, Gemini CLI, VS Code and others ([agents.md](https://agents.md/)). Donated to the Agentic AI Foundation, a Linux Foundation fund co-founded by OpenAI, Anthropic and Block ([OpenAI, 2025-12-09](https://openai.com/index/agentic-ai-foundation/)). |
-| **CLAUDE.md**                  | Claude Code's instruction file. It reads `AGENTS.md` only when there is no `CLAUDE.md`; the documented way to share one file is `@AGENTS.md` at the top of `CLAUDE.md` ([memory](https://code.claude.com/docs/en/memory)).                                                                                                    |
-| **Skills**                     | "Create a skill when you keep pasting the same instructions, checklist, or multi-step procedure into chat"; "a skill's body loads only when it's used" ([skills](https://code.claude.com/docs/en/skills)).                                                                                                                       |
-| **Hooks**                      | Shell commands run at points of the agent's lifecycle, giving "deterministic control: certain actions always happen rather than relying on the LLM to choose to run them" ([hooks](https://code.claude.com/docs/en/hooks-guide)).                                                                                              |
-| **MCP**                        | The Model Context Protocol, contributed by Anthropic to the same foundation ([OpenAI, 2025-12-09](https://openai.com/index/agentic-ai-foundation/)). Nx ships an MCP server for its workspaces ([Nx AI setup](https://nx.dev/docs/getting-started/ai-setup)).                                                                   |
-| **Spec-driven development**    | GitHub's [Spec Kit](https://github.com/github/spec-kit): the spec drives the plan, the tasks and the implementation. Its minimal flow: `/speckit-constitution` once per project, then `/speckit-specify`, `/speckit-plan`, `/speckit-tasks`, `/speckit-implement` for each feature.                                            |
+| What                        | Facts                                                                                                                                                                                                                                                                                                                                                                  |
+| --------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **AGENTS.md**               | "a README for agents", "used by over 60k open-source projects", read by Codex, Cursor, GitHub Copilot coding agent, Gemini CLI, VS Code and others ([agents.md](https://agents.md/)). Donated to the Agentic AI Foundation, a Linux Foundation fund co-founded by OpenAI, Anthropic and Block ([OpenAI, 2025-12-09](https://openai.com/index/agentic-ai-foundation/)). |
+| **CLAUDE.md**               | Claude Code's instruction file. It reads `AGENTS.md` only when there is no `CLAUDE.md`; the documented way to share one file is `@AGENTS.md` at the top of `CLAUDE.md` ([memory](https://code.claude.com/docs/en/memory)).                                                                                                                                             |
+| **Skills**                  | "Create a skill when you keep pasting the same instructions, checklist, or multi-step procedure into chat"; "a skill's body loads only when it's used" ([skills](https://code.claude.com/docs/en/skills)).                                                                                                                                                             |
+| **Hooks**                   | Shell commands run at points of the agent's lifecycle, giving "deterministic control: certain actions always happen rather than relying on the LLM to choose to run them" ([hooks](https://code.claude.com/docs/en/hooks-guide)).                                                                                                                                      |
+| **MCP**                     | The Model Context Protocol, contributed by Anthropic to the same foundation ([OpenAI, 2025-12-09](https://openai.com/index/agentic-ai-foundation/)). Nx ships an MCP server for its workspaces ([Nx AI setup](https://nx.dev/docs/getting-started/ai-setup)).                                                                                                          |
+| **Spec-driven development** | GitHub's [Spec Kit](https://github.com/github/spec-kit): the spec drives the plan, the tasks and the implementation. Its minimal flow: `/speckit-constitution` once per project, then `/speckit-specify`, `/speckit-plan`, `/speckit-tasks`, `/speckit-implement` for each feature.                                                                                    |
 
 ## 3. Good practices, from the official docs
 
@@ -154,17 +154,17 @@ on 2026-12-18, so no figure is kept here. To verify before relying on it.
 
 ## 4. What this project applies
 
-| Practice                                   | Where                                                                                     |
-| ------------------------------------------ | ----------------------------------------------------------------------------------------- |
-| Short, cross-tool agent instructions        | [AGENTS.md](../../AGENTS.md), [CLAUDE.md](../../CLAUDE.md), [ADR 0002](../decisions/0002-agent-instructions-in-agents-md.md) |
-| Procedures as skills                        | `.claude/skills/` (session start, session end, record a decision)                          |
-| Spec with testable acceptance criteria first | [docs/specs/](../specs/README.md)                                                         |
-| Checks the agent can run                    | CI from Phase 2; commands listed in `AGENTS.md` from Phase 1                               |
-| Formatting enforced by a tool, not a rule   | Prettier and `nx format:check` in CI; a formatting hook to evaluate in Phase 1             |
-| Decisions with their reasons and sources    | [docs/decisions/](../decisions/README.md)                                                  |
-| Human review and merge                      | The agent opens pull requests; the developer merges ([AGENTS.md](../../AGENTS.md#git))       |
-| Sources for every fact (the 93% above)      | Rule of every document ([docs map](../README.md#rules-for-every-document))                  |
-| Keep the skills (the first reason to avoid AI) | Teaching mode: the developer writes parts of the code ([working with AI](../guides/working-with-ai.md)) |
+| Practice                                       | Where                                                                                                                        |
+| ---------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| Short, cross-tool agent instructions           | [AGENTS.md](../../AGENTS.md), [CLAUDE.md](../../CLAUDE.md), [ADR 0002](../decisions/0002-agent-instructions-in-agents-md.md) |
+| Procedures as skills                           | `.claude/skills/` (session start, session end, record a decision)                                                            |
+| Spec with testable acceptance criteria first   | [docs/specs/](../specs/README.md)                                                                                            |
+| Checks the agent can run                       | CI from Phase 2; commands listed in `AGENTS.md` from Phase 1                                                                 |
+| Formatting enforced by a tool, not a rule      | Prettier and `nx format:check` in CI; a formatting hook to evaluate in Phase 1                                               |
+| Decisions with their reasons and sources       | [docs/decisions/](../decisions/README.md)                                                                                    |
+| Human review and merge                         | The agent opens pull requests; the developer merges ([AGENTS.md](../../AGENTS.md#git))                                       |
+| Sources for every fact (the 93% above)         | Rule of every document ([docs map](../README.md#rules-for-every-document))                                                   |
+| Keep the skills (the first reason to avoid AI) | Teaching mode: the developer writes parts of the code ([working with AI](../guides/working-with-ai.md))                      |
 
 ## 5. Not verified, to revisit
 

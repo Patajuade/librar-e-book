@@ -75,13 +75,13 @@ ADR statuses become `accepted` or the ADR is rewritten, and the specs lose their
 
 - [ ] The person chooses it for each book (recommended: Open Library's subjects mix genres, themes and lists)
 - [ ] Taken from Open Library's subjects
-- [X] Both: Open Library's subjects as suggestions, the person picks
+- [x] Both: Open Library's subjects as suggestions, the person picks
 
 ### 12. What does "sort by year" mean? — [spec 0004](../specs/0004-bookshelf.md)
 
 - [ ] The year of first publication
 - [ ] The year the book was read
-- [X] Both, as two sorts
+- [x] Both, as two sorts
 
 ### 13. A "currently reading" status? — [spec 0003](../specs/0003-reading-list.md)
 

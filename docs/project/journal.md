@@ -25,6 +25,7 @@ One entry per work session, most recent first. Format:
     - nobody is on the bypass list.
 
     Head branches are deleted automatically after a merge.
+
   - GitHub now has labels (`area:*`, `type:test`), one milestone per phase, a private project board
     linked to the repository, and issues #1 to #7. Issues #6 and #7 are blocked by the Nx issue
     (#4).

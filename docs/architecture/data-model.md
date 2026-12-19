@@ -39,16 +39,16 @@ safe to depend on".
 
 ## Endpoints (draft, `/api` prefix)
 
-| Method   | Path                   | Purpose                                                 | Spec |
-| -------- | ---------------------- | ------------------------------------------------------- | ---- |
-| `GET`    | `/health`              | The API is up                                           | —    |
-| —        | `/accounts/…`          | Sign up, sign in, sign out, current session (Phase 5)   | 0001 |
+| Method   | Path                     | Purpose                                                      | Spec |
+| -------- | ------------------------ | ------------------------------------------------------------ | ---- |
+| `GET`    | `/health`                | The API is up                                                | —    |
+| —        | `/accounts/…`            | Sign up, sign in, sign out, current session (Phase 5)        | 0001 |
 | `GET`    | `/books/search?q=&page=` | Search Open Library; each result says if it is in my library | 0002 |
-| `GET`    | `/library?status=`     | My books, optionally one status                         | 0003 |
-| `POST`   | `/library`             | Add a book with a status → `201 Created`                | 0002 |
-| `PATCH`  | `/library/{id}`        | Change the status or the genre → `204 No Content`       | 0003 |
-| —        | `/library/…`           | Save the order by hand of the shelf (shape in Phase 8)  | 0004 |
-| `DELETE` | `/library/{id}`        | Remove the book → `204 No Content`                      | 0003 |
+| `GET`    | `/library?status=`       | My books, optionally one status                              | 0003 |
+| `POST`   | `/library`               | Add a book with a status → `201 Created`                     | 0002 |
+| `PATCH`  | `/library/{id}`          | Change the status or the genre → `204 No Content`            | 0003 |
+| —        | `/library/…`             | Save the order by hand of the shelf (shape in Phase 8)       | 0004 |
+| `DELETE` | `/library/{id}`          | Remove the book → `204 No Content`                           | 0003 |
 
 ## Open design points
 

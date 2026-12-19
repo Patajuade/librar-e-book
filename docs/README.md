@@ -6,42 +6,42 @@ The documentation is split by **what the reader needs**, following the four kind
 
 ## Project
 
-| File                                       | Kind        | Content                                                          |
-| ------------------------------------------ | ----------- | ---------------------------------------------------------------- |
-| [project/vision.md](project/vision.md)     | Explanation | Pitch, users, features, learning goals, answered questions       |
-| [project/roadmap.md](project/roadmap.md)   | Reference   | Phases: what each one teaches, its tasks, how we know it is done |
-| [project/journal.md](project/journal.md)   | Reference   | Where we are, and one entry per work session                     |
-| [project/decision-checklist.md](project/decision-checklist.md) | Reference | The developer's answers to the first decisions (2026-12-18) |
+| File                                                           | Kind        | Content                                                          |
+| -------------------------------------------------------------- | ----------- | ---------------------------------------------------------------- |
+| [project/vision.md](project/vision.md)                         | Explanation | Pitch, users, features, learning goals, answered questions       |
+| [project/roadmap.md](project/roadmap.md)                       | Reference   | Phases: what each one teaches, its tasks, how we know it is done |
+| [project/journal.md](project/journal.md)                       | Reference   | Where we are, and one entry per work session                     |
+| [project/decision-checklist.md](project/decision-checklist.md) | Reference   | The developer's answers to the first decisions (2026-12-18)      |
 
 ## Architecture and decisions
 
-| File                                                   | Kind        | Content                                               |
-| ------------------------------------------------------ | ----------- | ----------------------------------------------------- |
-| [architecture/overview.md](architecture/overview.md)   | Explanation | Target architecture, diagrams, folders, principles    |
-| [architecture/data-model.md](architecture/data-model.md) | Reference | Draft entities and endpoints                          |
-| [decisions/](decisions/README.md)                      | Explanation | Architecture Decision Records (ADRs), one per choice  |
+| File                                                     | Kind        | Content                                              |
+| -------------------------------------------------------- | ----------- | ---------------------------------------------------- |
+| [architecture/overview.md](architecture/overview.md)     | Explanation | Target architecture, diagrams, folders, principles   |
+| [architecture/data-model.md](architecture/data-model.md) | Reference   | Draft entities and endpoints                         |
+| [decisions/](decisions/README.md)                        | Explanation | Architecture Decision Records (ADRs), one per choice |
 
 ## Specs
 
-| File                             | Kind      | Content                                                       |
-| -------------------------------- | --------- | ------------------------------------------------------------- |
-| [specs/](specs/README.md)        | Reference | One spec per feature: user stories and acceptance criteria   |
+| File                      | Kind      | Content                                                    |
+| ------------------------- | --------- | ---------------------------------------------------------- |
+| [specs/](specs/README.md) | Reference | One spec per feature: user stories and acceptance criteria |
 
 ## Research
 
-| File                                                                   | Content                                                              |
-| ---------------------------------------------------------------------- | -------------------------------------------------------------------- |
+| File                                                                       | Content                                                                    |
+| -------------------------------------------------------------------------- | -------------------------------------------------------------------------- |
 | [research/ai-assisted-development.md](research/ai-assisted-development.md) | The market and the good practices of AI-assisted development, with sources |
-| [research/book-apis.md](research/book-apis.md)                         | Open Library and Google Books compared, from their docs             |
-| [research/stack-versions.md](research/stack-versions.md)               | Current versions of every tool, verified on their official pages    |
+| [research/book-apis.md](research/book-apis.md)                             | Open Library and Google Books compared, from their docs                    |
+| [research/stack-versions.md](research/stack-versions.md)                   | Current versions of every tool, verified on their official pages           |
 
 ## Guides and learning
 
-| File                                                       | Kind        | Content                                                          |
-| ---------------------------------------------------------- | ----------- | ---------------------------------------------------------------- |
-| [guides/working-with-ai.md](guides/working-with-ai.md)     | How-to      | How the developer and the agent work together, step by step      |
-| [learning/glossary.md](learning/glossary.md)               | Reference   | Terms met in the project, each with its official definition      |
-| [learning/from-recip-e-book.md](learning/from-recip-e-book.md) | Explanation | What we keep from the previous project and what we change     |
+| File                                                           | Kind        | Content                                                     |
+| -------------------------------------------------------------- | ----------- | ----------------------------------------------------------- |
+| [guides/working-with-ai.md](guides/working-with-ai.md)         | How-to      | How the developer and the agent work together, step by step |
+| [learning/glossary.md](learning/glossary.md)                   | Reference   | Terms met in the project, each with its official definition |
+| [learning/from-recip-e-book.md](learning/from-recip-e-book.md) | Explanation | What we keep from the previous project and what we change   |
 
 A commands guide (how-to) is added in Phase 1, once there are commands to run.
 
