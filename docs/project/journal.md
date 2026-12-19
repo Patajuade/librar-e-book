@@ -1,6 +1,7 @@
 # Journal
 
-**Current phase: [Phase 1](roadmap.md#phase-1--nx-workspace)** (Phase 0 done on 2026-12-18).
+**Current phase: [Phase 2](roadmap.md#phase-2--continuous-integration)** (Phase 0 done on 2026-12-18,
+Phase 1 on 2026-12-19).
 
 One entry per work session, most recent first. Format:
 
@@ -14,6 +15,60 @@ One entry per work session, most recent first. Format:
 ```
 
 ## Sessions
+
+### 2026-12-19 — Phase 1: Nx workspace
+
+- Done:
+  - Phase 0 milestone closed.
+  - The "Protect main" ruleset now allows merge commits only and requires review conversations to
+    be resolved; squash and rebase merging are disabled in the repository settings
+    ([ADR 0012](../decisions/0012-protect-main-merge-commits.md)).
+  - [#4](https://github.com/Patajuade/librar-e-book/issues/4): the developer ran `nx init`
+    ([PR #10](https://github.com/Patajuade/librar-e-book/pull/10)). `package.json` comes from
+    `npm init`, and the nx install script is denied (`"allowScripts": {"nx": false}`).
+  - [#5](https://github.com/Patajuade/librar-e-book/issues/5): `.gitattributes` (LF line endings),
+    `.gitignore` (Nx and `dotnet new gitignore` templates), `.editorconfig` and Prettier 3.10.3
+    ([PR #11](https://github.com/Patajuade/librar-e-book/pull/11)).
+  - [#7](https://github.com/Patajuade/librar-e-book/issues/7): the "Commands" section of
+    `AGENTS.md` and [commands.md](../guides/commands.md)
+    ([PR #12](https://github.com/Patajuade/librar-e-book/pull/12)).
+  - [#6](https://github.com/Patajuade/librar-e-book/issues/6): `nx configure-ai-agents`, for Claude
+    Code only ([PR #13](https://github.com/Patajuade/librar-e-book/pull/13)). The Nx plugin
+    (`nx@nx-claude-plugins` 0.2.36) is installed at project scope.
+  - Phase 1 validation: `nx graph` works and `git status` is clean. On a fresh clone, `npm ci`,
+    `nx format:check --all` and `nx show projects` succeed, and every file is checked out with LF.
+  - Phase 1 milestone closed.
+- Learned:
+  - `nx init` adds Nx to an existing repository with a minimal setup, while
+    `create-nx-workspace` starts a new one
+    ([installation](https://nx.dev/docs/getting-started/installation)).
+  - npm 11 blocks the install scripts of dependencies until they are allowed
+    ([npm install-scripts](https://docs.npmjs.com/cli/v11/commands/npm-install-scripts)).
+  - `.gitattributes` overrides the local `core.autocrlf` setting
+    ([gitattributes](https://git-scm.com/docs/gitattributes)); `git ls-files --eol` shows the line
+    endings of the index and of the working copy.
+  - EditorConfig sets the editor's basics ([editorconfig.org](https://editorconfig.org/)); Prettier
+    formats the files ([configuration](https://prettier.io/docs/configuration)).
+    `nx format:check` without `--all` checks only the affected files.
+  - Claude Code plugins have scopes (user, project, local), and enabling one in the project
+    settings does not install it ([discover plugins](https://code.claude.com/docs/en/discover-plugins)).
+    A plugin can run code with the user's privileges.
+  - Stacked pull requests: a pull request based on another one's branch.
+  - The merge methods and what each does to the history
+    ([about merge methods](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/configuring-pull-request-merges/about-merge-methods-on-github)).
+- Next step: [Phase 2](roadmap.md#phase-2--continuous-integration), continuous integration. Write
+  its issues: the CI workflow, Dependabot, and the required CI check on `main`.
+- Open questions:
+  - `claude plugin list` says the plugin's listed packages are not installed and suggests
+    `claude plugin update`. Not explained yet.
+  - `npm audit` reports 2 low-severity minimatch findings through nx; the fix would downgrade nx to
+    24.0.6. Wait for an nx release?
+  - The live ruleset shows `require_extra_approval_for_unattributed_changes: true`, which was not
+    set on purpose. To verify in the GitHub docs.
+  - Docker Desktop must run before Phase 3.
+  - GitHub email settings: "Keep my email addresses private" and "Block command line pushes", if
+    not done yet.
+  - Phase 3: C# rules in `.editorconfig`, and the `global.json` pin.
 
 ### 2026-12-18 — Phase 0: environment and repository
 

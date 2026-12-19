@@ -6,9 +6,9 @@ A little bookworm project: an online library where I keep the books I **want to 
 It is also a **playground** to learn React, C#, CI/CD, Docker and AI-assisted development, the way
 they are practiced professionally.
 
-> **Status (2026-12-18): Phase 0 done.** No application code yet. The plan, the research and the
-> decisions are in [docs/](docs/README.md). The next step is
-> [Phase 1](docs/project/roadmap.md#phase-1--nx-workspace).
+> **Status (2026-12-19): Phase 1 done.** The repository is an Nx workspace, with no application
+> code yet. The plan, the research and the decisions are in [docs/](docs/README.md). The next step
+> is [Phase 2](docs/project/roadmap.md#phase-2--continuous-integration).
 
 ## What the app will do (first version)
 
