@@ -1,0 +1,23 @@
+{
+  "name": "librar-e-book",
+  "version": "1.0.0",
+  "description": "An online library: the books to read, being read and read, with read books shown as spines on an interactive bookshelf.",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Patajuade/librar-e-book.git"
+  },
+  "type": "commonjs",
+  "private": true,
+  "bugs": {
+    "url": "https://github.com/Patajuade/librar-e-book/issues"
+  },
+  "homepage": "https://github.com/Patajuade/librar-e-book#readme",
+  "devDependencies": {
+    "nx": "24.1.1"
+  },
+  "nx": {},
+  "allowScripts": {
+    "nx": false
+  }
+}
