@@ -28,7 +28,10 @@ phase starts, and update this page in the same pull request.
 Nx 24 supports Node 26.x, 24.x and ^22.13.0, according to the table that Nx calls "the official
 compatibility matrix" ([Nx with Node.js](https://nx.dev/docs/technologies/node/introduction),
 [source](https://github.com/nrwl/nx/blob/52e0c309/astro-docs/src/content/docs/technologies/node/introduction.mdoc)):
-the project pins Node 26 in `.nvmrc`.
+the project pins Node 26 in `.nvmrc`. The repository has nx 24.1.1 as a dev dependency, added by
+`nx init` ([#4](https://github.com/Patajuade/librar-e-book/issues/4)); its install script is denied
+in `allowScripts`, since npm 11 blocks dependency install scripts by default
+([npm install-scripts](https://docs.npmjs.com/cli/v11/commands/npm-install-scripts)).
 
 The project uses .NET 10 (LTS, [ADR 0005](../decisions/0005-dotnet-version.md)), so the 10.x line of
 the Npgsql provider, and PostgreSQL 18 ([ADR 0006](../decisions/0006-postgresql-and-ef-core.md)). The
