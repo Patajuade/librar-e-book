@@ -23,12 +23,25 @@ In bash, load fnm first: `eval "$(fnm env --shell bash)"`, then `fnm use`.
 
 ## Format
 
-| Command                     | What it does                            | When                                        |
-| --------------------------- | --------------------------------------- | ------------------------------------------- |
-| `npx nx format:check --all` | Checks that every file follows Prettier | Before pushing; the CI runs it from Phase 2 |
-| `npx nx format:write --all` | Formats every file with Prettier        | When the check fails, before committing     |
+| Command                     | What it does                            | When                                                |
+| --------------------------- | --------------------------------------- | --------------------------------------------------- |
+| `npx nx format:check --all` | Checks that every file follows Prettier | Before pushing; the CI runs it on each pull request |
+| `npx nx format:write --all` | Formats every file with Prettier        | When the check fails, before committing             |
 
 Without `--all`, these commands only look at the files affected by the changes.
+
+## Workflow lockfile
+
+The GitHub Actions used by the workflows are locked in `.github/workflows/actions.lock`
+([ADR 0014](../decisions/0014-lock-workflow-actions.md)). Install the extension once per machine:
+`gh extension install github/gh-actions-lock`.
+
+| Command                    | What it does                                                       | When                                                                                     |
+| -------------------------- | ------------------------------------------------------------------ | ---------------------------------------------------------------------------------------- |
+| `gh actions-lock`          | Pins each action of `.github/workflows` and updates `actions.lock` | After adding, removing or changing a `uses:` line; commit the lockfile with the workflow |
+| `gh actions-lock --verify` | Checks the lockfile without writing anything                       | Before pushing a workflow change; the CI runs it on each pull request                    |
+
+Never edit `actions.lock` by hand. Dependabot updates it in its own pull requests.
 
 ## Explore the workspace
 
