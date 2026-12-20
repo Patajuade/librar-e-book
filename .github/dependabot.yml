@@ -1,0 +1,29 @@
+# Dependabot version updates.
+# Docs: https://docs.github.com/en/code-security/reference/supply-chain-security/dependabot-options-reference
+# Ecosystems are added when their files exist: NuGet, .NET SDK (global.json) and Docker Compose in
+# Phase 3, Docker in Phase 9 (see docs/project/roadmap.md).
+version: 2
+updates:
+  # Actions used in .github/workflows (the directory must be "/").
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    # Conventional Commits: "ci(deps): bump …".
+    commit-message:
+      prefix: "ci"
+      include: "scope"
+    labels:
+      - "area:ci"
+
+  # npm packages of the root package.json (nx, prettier…).
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    # Conventional Commits: "build(deps-dev): bump …".
+    commit-message:
+      prefix: "build"
+      include: "scope"
+    labels:
+      - "area:infra"

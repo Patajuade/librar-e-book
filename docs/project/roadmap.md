@@ -69,7 +69,9 @@ per task, labels `area:frontend`, `area:backend`, `area:infra`, `area:ci`, `area
 - **Tasks**
   - CI workflow: format check, lint, test, build of the affected projects, on each pull request and
     on `main`.
-  - Dependabot for GitHub Actions, npm, NuGet and Docker.
+  - Dependabot for GitHub Actions and npm, the ecosystems that exist now
+    ([#17](https://github.com/Patajuade/librar-e-book/issues/17)). The others are added with their
+    files, in Phase 3 and Phase 9.
   - Make the CI check required on `main`.
 - **Validation**: a pull request with a formatting error is red; once fixed, it is green and can be
   merged.
@@ -90,6 +92,7 @@ per task, labels `area:frontend`, `area:backend`, `area:infra`, `area:ci`, `area
   - `DbContext`, first migration.
   - Request localization: the API answers in English or French (`.resx` files).
   - Integration test base on a PostgreSQL container; CI runs it.
+  - Dependabot: add the `nuget`, `dotnet-sdk` (`global.json`) and `docker-compose` ecosystems.
 - **Validation**: the API starts, `/health` answers 200, the tests pass locally and in CI.
 
 ## Phase 4 — Frontend foundations
@@ -156,6 +159,8 @@ Decisions: [ADR 0009](../decisions/0009-one-container-image.md) (one image) and
 - **Learn**: multi-stage Dockerfiles, `.dockerignore`, the .NET images (port 8080, the non-root `app`
   user), publishing to ghcr.io, GitHub environments and secrets, migrations at deployment; Azure
   Container Apps and Neon, starting with the points ADR 0011 leaves to check.
+- **Tasks**
+  - Dependabot: add the `docker` ecosystem for the Dockerfile.
 - **Validation**: a merge into `main` reaches a running environment without a manual step on the
   server.
 
