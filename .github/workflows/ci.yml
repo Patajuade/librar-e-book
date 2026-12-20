@@ -21,7 +21,7 @@ jobs:
     name: Format, lint, test, build
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
         with:
           # Full history, so that Nx can compare the commits; tree:0 keeps the clone small.
           fetch-depth: 0
@@ -29,7 +29,7 @@ jobs:
           # No later step pushes, so the token is not kept in the git config.
           persist-credentials: false
 
-      - uses: actions/setup-node@v7
+      - uses: actions/setup-node@v7.2.0
         with:
           # The same Node version as locally (.nvmrc).
           node-version-file: .nvmrc
@@ -39,7 +39,7 @@ jobs:
       - run: npm ci
 
       # Sets NX_BASE and NX_HEAD for `nx affected`: on main, the last commit that passed CI.
-      - uses: nrwl/nx-set-shas@v5
+      - uses: nrwl/nx-set-shas@v5.1.0
 
       - run: npx nx format:check --all
 
@@ -50,7 +50,7 @@ jobs:
     name: Verify actions.lock
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
 
