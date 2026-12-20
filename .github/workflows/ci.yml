@@ -1,0 +1,59 @@
+# Continuous integration: runs on each pull request and on each push to main.
+# Based on the Nx "Bring your own CI (GitHub Actions)" guide, without Nx Cloud.
+# Action versions are locked in actions.lock (ADR 0014): after changing a `uses:` line, run
+# `gh actions-lock` and commit the lockfile.
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+
+# Least privilege for GITHUB_TOKEN: read the code, and read the Actions runs
+# (nrwl/nx-set-shas looks for the last successful run on main).
+permissions:
+  actions: read
+  contents: read
+
+jobs:
+  main:
+    name: Format, lint, test, build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          # Full history, so that Nx can compare the commits; tree:0 keeps the clone small.
+          fetch-depth: 0
+          filter: tree:0
+          # No later step pushes, so the token is not kept in the git config.
+          persist-credentials: false
+
+      - uses: actions/setup-node@v7.2.0
+        with:
+          # The same Node version as locally (.nvmrc).
+          node-version-file: .nvmrc
+          cache: npm
+
+      # Exact versions of package-lock.json; install scripts follow package.json "allowScripts".
+      - run: npm ci
+
+      # Sets NX_BASE and NX_HEAD for `nx affected`: on main, the last commit that passed CI.
+      - uses: nrwl/nx-set-shas@v5.1.0
+
+      - run: npx nx format:check --all
+
+      # Only the projects touched by the change. No project has these targets yet.
+      - run: npx nx affected -t lint test build
+
+  lockfile:
+    name: Verify actions.lock
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+
+      # Fails when actions.lock is out of sync with the workflows, or a locked commit no longer
+      # matches its upstream tag.
+      - uses: github/gh-actions-lock@verify/v0.5.1

@@ -98,6 +98,8 @@ load the fnm hook, run `fnm use` first. Details: [docs/guides/commands.md](docs/
 - Install: `npm ci` (the exact versions of `package-lock.json`).
 - Format: `npx nx format:check --all` to check, `npx nx format:write --all` to fix.
 - Explore: `npx nx show projects`, `npx nx graph`.
+- Workflows: after changing a `uses:` line in `.github/workflows/`, run `gh actions-lock` and commit
+  `actions.lock` ([ADR 0014](docs/decisions/0014-lock-workflow-actions.md)).
 - Serve, test, lint and build arrive with the first projects (Phases 3 and 4).
 
 ## End of session
