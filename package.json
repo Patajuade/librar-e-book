@@ -14,7 +14,7 @@
   },
   "homepage": "https://github.com/Patajuade/librar-e-book#readme",
   "devDependencies": {
-    "nx": "24.1.1",
+    "nx": "24.2.1",
     "prettier": "3.10.3"
   },
   "nx": {},
